@@ -1,0 +1,20 @@
+# بيئات وأسرار
+venv/
+.env
+__pycache__/
+*.pyc
+
+# مفاتيح وقواعد بيانات محلية — لا تُرفع أبداً
+data/*.db
+data/.jwt_secret
+data/.app_key
+data/.app_salt
+
+# الواجهة الأمامية (إصلاح v6.0: node_modules كان مرفوعاً = 53MB!)
+frontend/node_modules/
+frontend/dist/
+
+# مخرجات
+*.png
+reports/
+.pytest_cache/
